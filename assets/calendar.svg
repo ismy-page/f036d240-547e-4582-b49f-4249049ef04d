@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-label="Printable weekly calendar for Nature Explorers">
+  <style>
+    text { font-family: Inter, Arial, sans-serif; }
+    .title { font: 700 28px Inter, Arial, sans-serif; }
+    .sub { fill: #4b5563; font-size: 14px; }
+    .head { font-weight: 700; }
+    .day { font-weight: 600; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="32" y="32" width="736" height="456" rx="16" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="50%" y="72" text-anchor="middle" class="title" fill="#065f46">Nature Explorers · Weekly Calendar</text>
+  <text x="50%" y="96" text-anchor="middle" class="sub">Planting on Mondays • Birdwatching on Wednesdays • Journals on Fridays</text>
+
+  <!-- Columns: Mon / Wed / Fri -->
+  <g transform="translate(48,128)">
+    <g>
+      <rect width="224" height="320" rx="12" fill="#ecfdf5" stroke="#86efac"/>
+      <text x="12" y="24" class="day" fill="#065f46">Mondays</text>
+      <text x="12" y="50" fill="#0b1320">Planting & Care</text>
+      <text x="12" y="74" class="sub">• Plant native saplings</text>
+      <text x="12" y="94" class="sub">• Water & stewardship</text>
+    </g>
+    <g transform="translate(256,0)">
+      <rect width="224" height="320" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="12" y="24" class="day" fill="#0c4a6e">Wednesdays</text>
+      <text x="12" y="50" fill="#0b1320">Birdwatching</text>
+      <text x="12" y="74" class="sub">• Quiet observation</text>
+      <text x="12" y="94" class="sub">• Species identification</text>
+    </g>
+    <g transform="translate(512,0)">
+      <rect width="224" height="320" rx="12" fill="#fff7ed" stroke="#fbbf24"/>
+      <text x="12" y="24" class="day" fill="#7c2d12">Fridays</text>
+      <text x="12" y="50" fill="#0b1320">Journals + Reflection</text>
+      <text x="12" y="74" class="sub">• Sketch & write</text>
+      <text x="12" y="94" class="sub">• Set intentions</text>
+    </g>
+  </g>
+</svg>
