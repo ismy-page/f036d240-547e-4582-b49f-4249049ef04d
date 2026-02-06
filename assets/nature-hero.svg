@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Nature illustration: trees and birds">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#f6fbf8"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38a169"/>
+      <stop offset="1" stop-color="#2f855a"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sky)"/>
+  <!-- ground -->
+  <ellipse cx="320" cy="410" rx="300" ry="60" fill="#d1fae5"/>
+  <!-- trees -->
+  <g transform="translate(120,180)">
+    <rect x="-6" y="120" width="12" height="64" fill="#8b5a2b" opacity=".8"/>
+    <circle cx="0" cy="110" r="46" fill="url(#leaf)"/>
+  </g>
+  <g transform="translate(250,160)">
+    <rect x="-6" y="140" width="12" height="64" fill="#8b5a2b" opacity=".8"/>
+    <circle cx="0" cy="120" r="56" fill="url(#leaf)"/>
+  </g>
+  <g transform="translate(420,190)">
+    <rect x="-5" y="114" width="10" height="64" fill="#8b5a2b" opacity=".8"/>
+    <circle cx="0" cy="104" r="40" fill="url(#leaf)"/>
+  </g>
+  <!-- birds -->
+  <g fill="#2563eb" opacity="0.8">
+    <path d="M80 120 q20 -20 40 0" stroke="#2563eb" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M120 120 q20 -20 40 0" stroke="#2563eb" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M460 90 q16 -16 32 0" stroke="#2563eb" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M492 90 q16 -16 32 0" stroke="#2563eb" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

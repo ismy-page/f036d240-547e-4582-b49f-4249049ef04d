@@ -3,166 +3,263 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Bloom</title>
-    <meta name="description" content="A calm, modern landing page template." />
+    <title>After-School Nature Explorers</title>
+    <meta name="description" content="Hands-on after-school nature program for kids: tree planting, birdwatching, and eco-friendly exploration. Reserve a spot today." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#adventures">Skip to content</a>
     <div class="page-shell">
-      <header class="container nav">
-        <a class="brand" href="#top" aria-label="Home">
-          <span class="brand-mark"></span>
-          Bloom
-        </a>
-        <nav class="nav-links">
-          <a href="#features">Features</a>
-          <a href="#story">Story</a>
-          <a href="#cta">Pricing</a>
-        </nav>
-        <div class="nav-actions">
-          <a class="ghost" href="#features">Explore</a>
-          <a class="pill" href="#cta">Start free</a>
+      <header class="nav" role="banner">
+        <div class="container nav-inner">
+          <a class="brand" href="#top" aria-label="Home">
+            <img class="brand-mark" src="./assets/nature-hero.svg" alt="Leaf and bird mark" width="34" height="34" />
+            Nature Explorers
+          </a>
+          <nav class="nav-links" aria-label="Primary">
+            <a href="#adventures">What We Do</a>
+            <a href="#schedule">Program Schedule</a>
+            <a href="#love">Why Parents Love Us</a>
+            <a href="#guides">Meet the Guides</a>
+            <a href="#signup">Sign Up</a>
+          </nav>
+          <div class="nav-actions">
+            <a class="pill small-pill" href="#signup">Reserve a Spot</a>
+          </div>
         </div>
       </header>
 
-      <main id="top" class="container">
-        <section class="hero">
-          <div class="hero-copy">
-            <div class="badge">Fresh drop · crafted for clarity</div>
-            <h1>Build a landing page people fall in love with.</h1>
+      <main id="top" class="site-main">
+        <!-- Hero -->
+        <section class="hero container" aria-label="After-School Nature Explorers">
+          <div class="hero-copy reveal">
+            <h1 class="display">After-School Nature Explorers</h1>
             <p class="lede">
-              A light, airy one-page template with room to tell your story, highlight what
-              matters, and guide visitors toward a single, confident action.
+              Hands-on adventures planting trees, learning about local wildlife, and growing with nature.
             </p>
             <div class="hero-actions">
-              <a class="pill" href="#cta">Launch in minutes</a>
-              <a class="ghost" href="#features">See what’s inside</a>
+              <a class="pill" href="#signup">Reserve a Spot</a>
+              <a class="ghost" href="#schedule">Download Activity Calendar</a>
             </div>
             <ul class="highlights">
-              <li>Responsive out of the box</li>
-              <li>Typography that stays calm under pressure</li>
-              <li>No build tools—just edit and ship</li>
+              <li><span aria-hidden="true">🌳</span> Tree planting you can be proud of</li>
+              <li><span aria-hidden="true">🕊️</span> Gentle birdwatching & identification</li>
+              <li><span aria-hidden="true">🔎</span> Curiosity-fueled exploration & journaling</li>
             </ul>
           </div>
-          <div class="hero-visual">
-            <div class="glass-card">
-              <p class="eyebrow">Live preview</p>
-              <h3>Less noise, more delight.</h3>
-              <p>
-                Swap copy, adjust colors, and keep the structure. This is your canvas for a
-                graceful announcement, product launch, or portfolio piece.
-              </p>
-              <div class="stat-row">
-                <div>
-                  <div class="stat-number">98%</div>
-                  <small>Happier first impressions</small>
-                </div>
-                <div>
-                  <div class="stat-number">5 min</div>
-                  <small>From clone to live</small>
-                </div>
-              </div>
-            </div>
+          <div class="hero-visual reveal" aria-hidden="true">
+            <img src="./assets/nature-hero.svg" alt="" class="hero-illustration" />
+            <div class="texture"></div>
           </div>
         </section>
 
-        <section id="features" class="section">
-          <div class="section-head">
-            <p class="eyebrow">What’s included</p>
-            <h2>Elegant defaults you can trust.</h2>
-            <p class="muted">
-              Clean spacing, balanced colors, and thoughtful microcopy—so you can focus on
-              your product instead of pixels.
+        <!-- What We Do -->
+        <section id="adventures" class="section container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Weekly Nature Adventures</p>
+            <h2>Learn by doing—gently guided outdoors.</h2>
+            <p class="muted">Three core experiences anchor every week.</p>
+          </div>
+          <div class="grid cards-3">
+            <article class="feature-card reveal">
+              <img src="./assets/icon-tree.svg" alt="Tree icon" class="icon-img" />
+              <h3>Tree Planting Workshops <sup class="age">Ages 6–12</sup></h3>
+              <p>Kids learn how to plant, water, and care for native saplings while understanding why trees matter.</p>
+            </article>
+            <article class="feature-card reveal">
+              <img src="./assets/icon-bird.svg" alt="Bird icon" class="icon-img" />
+              <h3>Guided Birdwatching Treks <sup class="age">Ages 7–12</sup></h3>
+              <p>Slow, mindful walks with binocular basics and fun species-spotting challenges.</p>
+            </article>
+            <article class="feature-card reveal">
+              <img src="./assets/icon-journal.svg" alt="Journal icon" class="icon-img" />
+              <h3>Nature Journaling & Exploration <sup class="age">Ages 6–12</sup></h3>
+              <p>Sketching, note-taking, and small experiments to capture observations and questions.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Program Schedule -->
+        <section id="schedule" class="section container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Program Schedule</p>
+            <h2>Our weekly rhythm keeps curiosity blooming.</h2>
+            <p class="muted">Download the printable calendar or explore the timeline below.</p>
+            <p>
+              <a class="ghost" href="./assets/calendar.svg" download="Nature-Explorers-Calendar.svg" aria-label="Download activity calendar">Download calendar</a>
             </p>
           </div>
-          <div class="grid">
-            <article class="feature-card">
-              <div class="icon">✨</div>
-              <h3>Light aesthetic</h3>
-              <p>Soft gradients, airy whitespace, and friendly typography guide the eye.</p>
-            </article>
-            <article class="feature-card">
-              <div class="icon">⚡️</div>
-              <h3>Fast by default</h3>
-              <p>Zero build tools or dependencies—just static files ready for any host.</p>
-            </article>
-            <article class="feature-card">
-              <div class="icon">📱</div>
-              <h3>Responsive</h3>
-              <p>Layouts adapt fluidly across breakpoints without extra work.</p>
-            </article>
-            <article class="feature-card">
-              <div class="icon">🧭</div>
-              <h3>Clear pathways</h3>
-              <p>Calls-to-action stay visible and consistent from hero to footer.</p>
-            </article>
-          </div>
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="day">Mondays</div>
+              <div class="card soft">
+                <h4>Planting & Care</h4>
+                <p>Hands in the soil—planting native trees, watering, and learning stewardship.</p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <div class="day">Wednesdays</div>
+              <div class="card soft">
+                <h4>Birdwatching</h4>
+                <p>Quiet observation, species ID, and nature etiquette along nearby paths.</p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <div class="day">Fridays</div>
+              <div class="card soft">
+                <h4>Journals + Reflection</h4>
+                <p>Capture the week in drawings and words; set intentions for our next outing.</p>
+              </div>
+            </li>
+          </ol>
         </section>
 
-        <section id="story" class="section split">
-          <div class="section-head">
-            <p class="eyebrow">Story</p>
-            <h2>Designed for teams who crave simplicity.</h2>
-            <p class="muted">
-              Whether you’re announcing a launch or collecting signups, Bloom keeps things
-              poised and purposeful. Swap in your copy, drop in a few visuals, and you’re ready.
-            </p>
+        <!-- Why Parents Love Us -->
+        <section id="love" class="section container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Why Parents Love Us</p>
+            <h2>Outcomes that feel good—for kids and the planet.</h2>
           </div>
-          <div class="list-card">
-            <div class="list-row">
-              <div class="dot"></div>
-              <div>
-                <h4>Built to feel confident</h4>
-                <p>Every section reinforces a single outcome. Nothing extra, nothing loud.</p>
-              </div>
+          <div class="love-grid">
+            <div class="stats reveal">
+              <div class="chip" aria-label="100+ trees planted"><strong>100+</strong> trees planted</div>
+              <div class="chip sky" aria-label="15 species observed"><strong>15</strong> species observed</div>
+              <div class="chip earth" aria-label="Daily mindfulness moments">daily mindfulness moments</div>
             </div>
-            <div class="list-row">
-              <div class="dot"></div>
-              <div>
-                <h4>Guided by calm motion</h4>
-                <p>Subtle transitions add depth without distracting from the message.</p>
-              </div>
-            </div>
-            <div class="list-row">
-              <div class="dot"></div>
-              <div>
-                <h4>Ready for any brand</h4>
-                <p>Neutral palette and sensible spacing make customization painless.</p>
-              </div>
+            <div class="quotes">
+              <figure class="quote reveal">
+                <blockquote>
+                  “My child comes home calm, muddy, and proud. It’s the best part of our week.”
+                </blockquote>
+                <figcaption>— Maya, parent</figcaption>
+              </figure>
+              <figure class="quote reveal">
+                <blockquote>
+                  “They learned more bird names in a month than I knew in years—so sweet to see.”
+                </blockquote>
+                <figcaption>— Jerome, parent</figcaption>
+              </figure>
             </div>
           </div>
         </section>
 
-        <section id="cta" class="section cta">
-          <div class="cta-inner">
-            <div>
-              <p class="eyebrow">Call to action</p>
-              <h2>Fall in love with your launch.</h2>
-              <p class="muted">
-                Ship the most lovable version of your story today. Update the copy, adjust the
-                accent color, and publish—no fuss.
-              </p>
-            </div>
-            <div class="cta-actions">
-              <button class="pill" id="ctaButton" type="button">Make it yours</button>
-              <p class="small" id="ctaResult" aria-live="polite"></p>
+        <!-- Meet the Guides -->
+        <section id="guides" class="section container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Meet the Guides</p>
+            <h2>Caring mentors with outdoor expertise.</h2>
+          </div>
+          <div class="grid guides">
+            <article class="guide-card reveal">
+              <img class="avatar" src="./assets/guide-amy.svg" alt="Photo of Amy, Certified Youth Naturalist" />
+              <div>
+                <h3>Amy Rivera <span class="badge">Certified Youth Naturalist</span></h3>
+                <p>A forest ecology enthusiast who loves teaching hands-on planting and care.</p>
+              </div>
+            </article>
+            <article class="guide-card reveal">
+              <img class="avatar" src="./assets/guide-lee.svg" alt="Photo of Lee, Birding Mentor" />
+              <div>
+                <h3>Lee Chen <span class="badge">Birding Mentor</span></h3>
+                <p>Patient spotter with a knack for turning quiet moments into discoveries.</p>
+              </div>
+            </article>
+            <article class="guide-card reveal">
+              <img class="avatar" src="./assets/guide-river.svg" alt="Photo of River, Outdoor Educator" />
+              <div>
+                <h3>River Patel <span class="badge">Outdoor Educator</span></h3>
+                <p>Encourages reflective journaling and gentle exploration techniques.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Sign Up -->
+        <section id="signup" class="section cta">
+          <div class="container">
+            <div class="cta-inner reveal" role="region" aria-labelledby="signup-title">
+              <div class="cta-copy">
+                <p class="eyebrow">Reserve your spot</p>
+                <h2 id="signup-title">Sign up for Nature Explorers</h2>
+                <p class="muted">Limited slots. Fully insured. Safety-first, always.</p>
+              </div>
+              <form id="signupForm" class="form" novalidate aria-describedby="formNote">
+                <div class="form-row">
+                  <label for="childName">Child’s name</label>
+                  <input id="childName" name="childName" type="text" required aria-required="true" />
+                  <p class="error" id="err-childName"></p>
+                </div>
+                <div class="form-row two">
+                  <div>
+                    <label for="age">Age</label>
+                    <input id="age" name="age" type="number" min="5" max="14" required aria-required="true" />
+                    <p class="error" id="err-age"></p>
+                  </div>
+                  <div>
+                    <label for="day">Preferred day</label>
+                    <select id="day" name="day" required aria-required="true">
+                      <option value="" selected>Select…</option>
+                      <option>Mondays</option>
+                      <option>Wednesdays</option>
+                      <option>Fridays</option>
+                    </select>
+                    <p class="error" id="err-day"></p>
+                  </div>
+                </div>
+                <div class="form-row two">
+                  <div>
+                    <label for="email">Parent email</label>
+                    <input id="email" name="email" type="email" required aria-required="true" />
+                    <p class="error" id="err-email"></p>
+                  </div>
+                  <div>
+                    <label for="phone">Parent phone</label>
+                    <input id="phone" name="phone" type="tel" required aria-required="true" />
+                    <p class="error" id="err-phone"></p>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <label for="note">Tell us what excites your child!</label>
+                  <textarea id="note" name="note" rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                  <button class="pill" type="submit">Submit</button>
+                  <p id="formNote" class="small" aria-live="polite"></p>
+                </div>
+              </form>
             </div>
           </div>
         </section>
       </main>
 
-      <footer class="container footer">
-        <small>© <span id="year"></span> Bloom—crafted for clarity.</small>
+      <footer class="footer" role="contentinfo">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <strong>Nature Explorers</strong>
+            <p class="small">© <span id="year"></span> Nature Explorers. All rights reserved.</p>
+          </div>
+          <address class="contact">
+            <a href="mailto:hello@nature-explorers.example">hello@nature-explorers.example</a>
+            <a href="tel:+15555551234">(555) 555-1234</a>
+            <span>123 Greenway Lane, Hometown, USA</span>
+          </address>
+          <div class="social" aria-label="Social media">
+            <a class="chip" href="#" aria-label="Instagram (placeholder)">IG</a>
+            <a class="chip" href="#" aria-label="Facebook (placeholder)">FB</a>
+            <a class="chip" href="#" aria-label="X/Twitter (placeholder)">X</a>
+          </div>
+        </div>
       </footer>
     </div>
 
     <script src="./script.js" defer></script>
   </body>
 </html>
+
